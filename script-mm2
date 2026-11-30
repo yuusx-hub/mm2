@@ -1,4 +1,4 @@
 setclipboard = function() end
 toclipboard = function() end
 
-loadstring(game:HttpGet("https://cdn.sourceb.in/bins/Nl1xkWrTWO/0"))()
+loadstring(game:HttpGet("https://star-scripts.com/api/run/t6ICM2oK7P0GflR0M3BpEwW1_pb7wXn8"))()
