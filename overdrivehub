@@ -1,4 +1,4 @@
 setclipboard = function() end
 toclipboard = function() end
 
-loadstring(game:HttpGet("https://star-scripts.com/api/run/WW1Hp9Wfk8bpllbGfnllXJak_q2ZnwEu"))()
+loadstring(game:HttpGet("https://project-reverse.org/api/run/d0c631b7f7e245c9ab4d8c50b0afbd9e"))()
